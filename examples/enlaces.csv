@@ -1,0 +1,6 @@
+enlace,sede,capacidad_mbps,p95_rx_mbps,p95_tx_mbps
+DEMO-001,Planta Ficticia Norte,100,34,85
+DEMO-002,Bodega Ficticia Sur,100,72,32
+DEMO-003,Oficina Ficticia Oeste,300,115,140
+DEMO-004,Planta Ficticia Centro,200,90,90
+DEMO-005,Sede Ficticia Remota,50,35,33
