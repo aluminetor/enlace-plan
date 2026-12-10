@@ -1,0 +1,48 @@
+# Enlace Plan
+
+Planificador de capacidad de enlaces de telecomunicaciones. Carga un CSV de
+métricas históricas y estima cuáles enlaces conviene revisar si crece el tráfico.
+Trabaja sin conexión y no necesita NetBox, Grafana ni credenciales.
+
+## Probar en dos minutos
+
+Requiere Python 3.10 o posterior, sin paquetes externos. Desde la raíz:
+
+```powershell
+python -m enlace_plan examples/enlaces.csv --crecimiento 20 --umbral 80
+python -m enlace_plan examples/enlaces.csv --crecimiento 30 --salida reporte.csv
+```
+
+En Linux, usa `python3` si `python` no está disponible. La segunda orden
+crea un CSV que puedes importar en Power BI. Si el archivo `reporte.csv`
+ya existe, usa otro nombre; la herramienta no lo sobrescribe.
+
+## Qué significan los datos
+
+| Columna de entrada | Contenido |
+| --- | --- |
+| `enlace` | Identificador único del enlace |
+| `sede` | Nombre de la sede |
+| `capacidad_mbps` | Capacidad efectiva por dirección, en Mb/s, mayor que cero |
+| `p95_rx_mbps` | Percentil 95 de tráfico recibido, en Mb/s |
+| `p95_tx_mbps` | Percentil 95 de tráfico transmitido, en Mb/s |
+
+Usa CSV UTF-8, separado por comas, con punto decimal. El p95 resume el nivel
+en el que cae aproximadamente el 95 % de las mediciones; **no** es el pico
+máximo. Usa RX y TX del mismo periodo. El ejemplo incluido es ficticio.
+
+La herramienta toma la dirección más cargada, sin sumar RX y TX. Proyecta
+su p95 con el crecimiento indicado, lo divide entre la capacidad y calcula
+el margen en Mb/s. Clasifica como `AL_LIMITE` si el resultado llega a 100 %,
+`REVISAR` si llega al umbral sin alcanzar 100 %, y `OK` por debajo del umbral.
+
+Con 20 % de crecimiento, `DEMO-001` pasa de 85 a 102 Mb/s en TX para un enlace
+de 100 Mb/s. El margen de −2 Mb/s indica que **ese escenario** supera la
+capacidad, no que haya saturación comprobada. El modelo no contempla enlaces
+asimétricos ni pronostica la demanda: compara escenarios simples de planeación.
+
+## Pruebas
+
+```powershell
+python -m unittest discover -s tests -v
+```
