@@ -31,6 +31,13 @@ Usa CSV UTF-8, separado por comas, con punto decimal. El p95 resume el nivel
 en el que cae aproximadamente el 95 % de las mediciones; **no** es el pico
 máximo. Usa RX y TX del mismo periodo. El ejemplo incluido es ficticio.
 
+Antes de armar el CSV, comprueba que RX y TX usen el mismo intervalo de
+muestreo y la misma unidad. Si tu monitor exporta bit/s, divide entre
+1.000.000 (85.000.000 bit/s son 85 Mb/s). No rellenes con cero los huecos
+de monitoreo: cero significa que mediste tráfico nulo, no que faltó el dato.
+Usa la capacidad efectiva del servicio: si un puerto de 1 Gb/s tiene un
+circuito limitado a 100 Mb/s, registra 100, no 1000.
+
 La herramienta toma la dirección más cargada, sin sumar RX y TX. Proyecta
 su p95 con el crecimiento indicado, lo divide entre la capacidad y calcula
 el margen en Mb/s. Clasifica como `AL_LIMITE` si el resultado llega a 100 %,
