@@ -18,3 +18,12 @@ incluye la dirección más cargada, utilización proyectada, margen y estado.
 Si comparas varios reportes, añade una columna de escenario a cada uno antes de
 combinarlos: el CSV no incluye el crecimiento aplicado. Así puedes filtrar
 por corrida sin confundir filas del mismo enlace.
+
+## Qué enlaces revisar primero
+
+Filtra primero por un solo escenario y por estado `AL_LIMITE` o `REVISAR`.
+Ordena por utilización proyectada de mayor a menor para ver qué enlaces están
+más cerca de su propio límite (o más por encima). Usa el margen en Mb/s para
+entender la diferencia en capacidad: si dos enlaces de 100 y 500 Mb/s están al
+90 %, les quedan 10 y 50 Mb/s, respectivamente. Esas cifras son del escenario,
+no una alerta en tiempo real.
