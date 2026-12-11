@@ -1,0 +1,20 @@
+# Ideas para visualizar el reporte
+
+Importa el CSV de salida, no el inventario de entrada. La exportación ya
+incluye la dirección más cargada, utilización proyectada, margen y estado.
+
+- Conserva `enlace`, `sede`, `direccion_dominante` y `estado` como texto.
+- Lee las columnas de utilización y margen como números decimales. El CSV usa
+  punto decimal; si tu configuración regional espera coma, importa los números
+  con una configuración regional que reconozca el punto.
+- `utilizacion_proyectada_pct` ya está en escala 0–100: 102,00 en la tabla
+  significa 102 %, no 10.200 %. Si usas formato porcentual nativo a partir de
+  esa columna, divídela por 100 primero.
+- Ordena un gráfico de barras por utilización proyectada y agrega una
+  referencia al 100 %. En una tabla, muestra enlace, sede, dirección y margen
+  juntos para poder identificar qué revisar. No sumes los porcentajes de varios
+  enlaces como si representaran la utilización total de la red.
+
+Si comparas varios reportes, añade una columna de escenario a cada uno antes de
+combinarlos: el CSV no incluye el crecimiento aplicado. Así puedes filtrar
+por corrida sin confundir filas del mismo enlace.
