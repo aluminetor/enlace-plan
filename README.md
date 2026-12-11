@@ -41,6 +41,11 @@ de 100 Mb/s. El margen de −2 Mb/s indica que **ese escenario** supera la
 capacidad, no que haya saturación comprobada. El modelo no contempla enlaces
 asimétricos ni pronostica la demanda: compara escenarios simples de planeación.
 
+## Siguientes pasos
+
+- [Compara el escenario base con un crecimiento del 20 % y del 40 %](docs/comparar-escenarios.md).
+- [Usa el CSV de salida para armar un tablero en Power BI](docs/reporte-power-bi.md).
+
 ## Pruebas
 
 ```powershell
