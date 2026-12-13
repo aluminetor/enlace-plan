@@ -25,3 +25,14 @@ de categoría al crecimiento simulado, no a un cambio de reglas.
 Si quieres conservar un 20 % de margen, la capacidad mínima del escenario
 del +20 % sería 102 / 0,80 = 127,5 Mb/s. Es una referencia de planeación, no
 una recomendación de compra sin validar las mediciones.
+
+## Crecimiento hasta el límite
+
+Si el p95 de la dirección más cargada es mayor que cero, el crecimiento que
+llevaría al 100 % se calcula como `(capacidad / p95 - 1) × 100`. En `DEMO-001`,
+`(100 / 85 - 1) × 100 ≈ 17,65 %`. Esto no equivale al umbral de revisión del
+80 %: este enlace ya lo supera en el escenario base.
+
+Si el p95 ya iguala o supera la capacidad, no queda margen en el escenario
+base. Si el p95 es cero, no dividas: comprueba primero que sea una medición
+válida y no un dato faltante.
