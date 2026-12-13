@@ -50,6 +50,7 @@ asimétricos ni pronostica la demanda: compara escenarios simples de planeación
 
 ## Siguientes pasos
 
+- [Valida el CSV y comprueba que el ejemplo funciona](docs/revisar-csv.md).
 - [Compara el escenario base con un crecimiento del 20 % y del 40 %](docs/comparar-escenarios.md).
 - [Usa el CSV de salida para armar un tablero en Power BI](docs/reporte-power-bi.md).
 
