@@ -27,3 +27,11 @@ más cerca de su propio límite (o más por encima). Usa el margen en Mb/s para
 entender la diferencia en capacidad: si dos enlaces de 100 y 500 Mb/s están al
 90 %, les quedan 10 y 50 Mb/s, respectivamente. Esas cifras son del escenario,
 no una alerta en tiempo real.
+
+## Contar enlaces sin duplicarlos
+
+Si la tarjeta del tablero dice «Enlaces», filtra un escenario o usa un
+recuento distinto del campo `enlace`. Con tres escenarios, el ejemplo de
+cinco enlaces produce quince filas, pero sigue representando cinco enlaces.
+Para comparar estados entre escenarios, agrupa por `escenario` y `estado`
+en vez de sumar tarjetas de distintas corridas.
