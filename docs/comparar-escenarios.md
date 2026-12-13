@@ -36,3 +36,10 @@ llevaría al 100 % se calcula como `(capacidad / p95 - 1) × 100`. En `DEMO-001`
 Si el p95 ya iguala o supera la capacidad, no queda margen en el escenario
 base. Si el p95 es cero, no dividas: comprueba primero que sea una medición
 válida y no un dato faltante.
+
+## Cambiar el umbral sin cambiar el escenario
+
+Con crecimiento del 20 %, `DEMO-002` pasa de 72 a 86,4 Mb/s en RX sobre
+100 Mb/s de capacidad. Queda `REVISAR` con umbral del 80 % y `OK` con uno
+del 90 %. La utilización (86,4 %) y el margen (13,6 Mb/s) son idénticos:
+el umbral cambia la etiqueta de revisión, no la capacidad ni el tráfico.
