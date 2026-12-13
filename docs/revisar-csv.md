@@ -1,0 +1,12 @@
+# Revisar el CSV antes de simular
+
+1. Abre el archivo como texto y comprueba que la primera fila tenga las columnas del ejemplo.
+2. Revisa que cada enlace tenga un identificador único y que capacidad, RX y TX estén en Mb/s.
+3. Si la hoja de cálculo exporta con punto y coma o usa coma decimal, convierte el formato antes de ejecutar el programa. Una capacidad de 100,5 Mb/s debe escribirse `100.5`.
+4. Si el programa no puede crear el reporte, revisa que la carpeta exista y que el nombre de salida no esté ocupado. Para aislar el problema, ejecuta primero el ejemplo sin `--salida`.
+
+```powershell
+python -m enlace_plan examples/enlaces.csv --crecimiento 20 --umbral 80
+```
+
+Con el ejemplo intacto verás cinco enlaces: uno `AL_LIMITE`, dos `REVISAR` y dos `OK`. Si funciona el ejemplo pero no tu archivo, compara sus encabezados, unidades y separadores.
