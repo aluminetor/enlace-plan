@@ -43,3 +43,11 @@ Con crecimiento del 20 %, `DEMO-002` pasa de 72 a 86,4 Mb/s en RX sobre
 100 Mb/s de capacidad. Queda `REVISAR` con umbral del 80 % y `OK` con uno
 del 90 %. La utilización (86,4 %) y el margen (13,6 Mb/s) son idénticos:
 el umbral cambia la etiqueta de revisión, no la capacidad ni el tráfico.
+
+## El mismo crecimiento no deja el mismo margen
+
+En el escenario de +40 %, con el umbral al 80 %, `DEMO-004` queda en
+126 Mb/s sobre 200 Mb/s (63 %, `OK`). `DEMO-005` queda en 49 Mb/s sobre
+50 Mb/s (98 %, `REVISAR`). Aunque el primer enlace lleva más tráfico,
+al segundo solo le queda 1 Mb/s de margen. Para decidir por cuál empezar,
+compara el tráfico con la capacidad de cada servicio, no solo los Mb/s.
