@@ -10,3 +10,13 @@ python -m enlace_plan examples/enlaces.csv --crecimiento 20 --umbral 80
 ```
 
 Con el ejemplo intacto verás cinco enlaces: uno `AL_LIMITE`, dos `REVISAR` y dos `OK`. Si funciona el ejemplo pero no tu archivo, compara sus encabezados, unidades y separadores.
+
+## Dejar una fila por enlace
+
+Si el monitor exporta RX y TX en filas separadas, combina ambas por ID del
+enlace y por el mismo período. Por ejemplo, dos registros de `DEMO-001` con
+p95 de 34 Mb/s en RX y 85 Mb/s en TX se convierten en una fila con
+`capacidad_mbps=100`, `p95_rx_mbps=34` y `p95_tx_mbps=85`. No promedies
+las dos direcciones ni uses una lectura de otra semana para completar un
+valor que falta. Si el nombre de la sede usa comas, ponlo entre comillas
+para que el CSV lo conserve en una sola columna.
