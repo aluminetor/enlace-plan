@@ -35,3 +35,12 @@ recuento distinto del campo `enlace`. Con tres escenarios, el ejemplo de
 cinco enlaces produce quince filas, pero sigue representando cinco enlaces.
 Para comparar estados entre escenarios, agrupa por `escenario` y `estado`
 en vez de sumar tarjetas de distintas corridas.
+
+## Leer el signo del margen
+
+En el tablero, un margen positivo es capacidad disponible en el escenario;
+cero significa que la proyección llega justo al límite; un valor negativo
+indica cuánto lo supera. Conserva el signo: el margen de −2 Mb/s de
+`DEMO-001` en el escenario +20 % significa un exceso proyectado de 2 Mb/s,
+no 2 Mb/s libres. Si aplicas colores, separa el cero de los valores
+positivos para que no aparezca como capacidad disponible.
