@@ -51,3 +51,13 @@ En el escenario de +40 %, con el umbral al 80 %, `DEMO-004` queda en
 50 Mb/s (98 %, `REVISAR`). Aunque el primer enlace lleva más tráfico,
 al segundo solo le queda 1 Mb/s de margen. Para decidir por cuál empezar,
 compara el tráfico con la capacidad de cada servicio, no solo los Mb/s.
+
+## Estimar cuándo empieza la revisión
+
+Para un enlace con p95 positivo que aún está por debajo del umbral, el
+crecimiento hasta la revisión es
+`(capacidad × umbral / 100 / p95 - 1) × 100`.
+Con el umbral en 80 %, `DEMO-002` debe pasar de 72 a 80 Mb/s: basta un
+crecimiento de aproximadamente 11,11 % para llegar al umbral. En cambio,
+alcanzar los 100 Mb/s requeriría aproximadamente 38,89 %. Son dos puntos
+distintos de la simulación, no fechas previstas.
