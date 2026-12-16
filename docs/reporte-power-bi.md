@@ -44,3 +44,11 @@ indica cuánto lo supera. Conserva el signo: el margen de −2 Mb/s de
 `DEMO-001` en el escenario +20 % significa un exceso proyectado de 2 Mb/s,
 no 2 Mb/s libres. Si aplicas colores, separa el cero de los valores
 positivos para que no aparezca como capacidad disponible.
+
+## Comprobar que el tablero coincide con el reporte
+
+Antes de diseñar el tablero, filtra el escenario +20 % (umbral del 80 %) y
+compara con la salida del programa: deben verse cinco enlaces, uno
+`AL_LIMITE`, dos `REVISAR` y dos `OK`. Busca `DEMO-001`: debe mostrar
+102 % de utilización y −2 Mb/s de margen. Si no coinciden esos dos valores,
+revisa primero el filtro de escenario y el tipo de datos de las columnas.
