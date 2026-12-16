@@ -20,3 +20,11 @@ p95 de 34 Mb/s en RX y 85 Mb/s en TX se convierten en una fila con
 las dos direcciones ni uses una lectura de otra semana para completar un
 valor que falta. Si el nombre de la sede usa comas, ponlo entre comillas
 para que el CSV lo conserve en una sola columna.
+
+## Registrar el periodo de medición
+
+Anota junto al CSV el intervalo de fechas, la zona horaria y la frecuencia de
+muestreo. Usa el mismo criterio en todos los enlaces que quieras comparar.
+Si tienes un p95 por día y quieres el p95 semanal, calcúlalo sobre las
+mediciones originales de la semana: promediar los siete p95 diarios no
+produce el p95 semanal. Conserva el CSV original para poder repetir el cálculo.
