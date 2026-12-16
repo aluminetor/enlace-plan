@@ -48,6 +48,12 @@ de 100 Mb/s. El margen de −2 Mb/s indica que **ese escenario** supera la
 capacidad, no que haya saturación comprobada. El modelo no contempla enlaces
 asimétricos ni pronostica la demanda: compara escenarios simples de planeación.
 
+**Qué hacer con el resultado:** usa `REVISAR` para priorizar la revisión de
+capacidad y `AL_LIMITE` para identificar escenarios que alcanzan o superan
+el límite. Si estás investigando una alerta real, contrasta por separado
+las métricas del minuto del incidente: este reporte solo usa p95 histórico
+y el crecimiento que indicaste.
+
 ## Siguientes pasos
 
 - [Valida el CSV y comprueba que el ejemplo funciona](docs/revisar-csv.md).
