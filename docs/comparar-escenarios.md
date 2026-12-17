@@ -61,3 +61,18 @@ Con el umbral en 80 %, `DEMO-002` debe pasar de 72 a 80 Mb/s: basta un
 crecimiento de aproximadamente 11,11 % para llegar al umbral. En cambio,
 alcanzar los 100 Mb/s requeriría aproximadamente 38,89 %. Son dos puntos
 distintos de la simulación, no fechas previstas.
+
+## Comparar dos capacidades para la misma demanda
+
+Si evalúas ampliar `DEMO-001`, mantén el mismo p95 de 85 Mb/s y el mismo
+crecimiento del 20 %. En dos copias separadas del CSV de entrada, cambia
+solo la capacidad de ese enlace y exporta cada corrida a un archivo distinto:
+
+| Capacidad evaluada | Tráfico proyectado | Utilización | Margen | Estado con umbral del 80 % |
+| --- | ---: | ---: | ---: | --- |
+| 120 Mb/s | 102 Mb/s | 85 % | 18 Mb/s | `REVISAR` |
+| 150 Mb/s | 102 Mb/s | 68 % | 48 Mb/s | `OK` |
+
+Las dos capacidades cubren los 102 Mb/s proyectados, pero solo la de
+150 Mb/s queda por debajo del umbral en este ejemplo. Conserva separado
+el inventario original: estas capacidades son hipótesis, no mediciones.
