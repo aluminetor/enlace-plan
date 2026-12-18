@@ -52,3 +52,13 @@ compara con la salida del programa: deben verse cinco enlaces, uno
 `AL_LIMITE`, dos `REVISAR` y dos `OK`. Busca `DEMO-001`: debe mostrar
 102 % de utilización y −2 Mb/s de margen. Si no coinciden esos dos valores,
 revisa primero el filtro de escenario y el tipo de datos de las columnas.
+
+## Resumir una sede sin esconder el enlace más cargado
+
+Para responder «¿qué sede tiene al menos un enlace cerca del límite?»,
+filtra un solo escenario y muestra el máximo de
+`utilizacion_proyectada_pct` por sede. Si dos enlaces de una sede están al
+95 % y al 35 %, el máximo muestra 95 %; el promedio de 65 % escondería el
+enlace que requiere revisión. Titula el indicador «Utilización máxima de un
+enlace por sede» y deja el detalle por enlace debajo. No lo presentes como
+utilización total de la sede.
