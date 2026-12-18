@@ -28,3 +28,12 @@ muestreo. Usa el mismo criterio en todos los enlaces que quieras comparar.
 Si tienes un p95 por día y quieres el p95 semanal, calcúlalo sobre las
 mediciones originales de la semana: promediar los siete p95 diarios no
 produce el p95 semanal. Conserva el CSV original para poder repetir el cálculo.
+
+## Distinguir falta de muestras de tráfico bajo
+
+Si esperabas una muestra cada 5 minutos durante una hora y recibiste 9 de
+las 12 esperadas, registra una cobertura del 75 %. No rellenes las tres
+faltantes con ceros: un hueco significa que no hubo medición, no que el
+enlace no tuviera tráfico. Si el hueco coincide con la hora de mayor
+demanda, marca el p95 como incompleto antes de usarlo para dimensionar
+capacidad. La cobertura se revisa en la fuente; no es una columna del reporte.
