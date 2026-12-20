@@ -44,3 +44,10 @@ Si RX tiene 12 muestras y TX solo 9 de las 12 esperadas, la cobertura es
 100 % en RX y 75 % en TX. No des por completo el enlace solo porque RX está
 completo: el p95 de TX puede no reflejar su carga si faltan las horas de
 mayor tráfico. Revisa el hueco en la fuente antes de comparar direcciones.
+
+## Conservar los ceros iniciales de los identificadores
+
+Si un proveedor identifica un circuito como `00042`, importa `enlace`
+como texto al abrir el CSV en una hoja de cálculo. Convertirlo a número lo
+deja como `42` y puede romper el cruce con el inventario. Guarda el original
+y comprueba el identificador en el texto del CSV después de exportar.
