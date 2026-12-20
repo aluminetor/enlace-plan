@@ -65,3 +65,10 @@ y el crecimiento que indicaste.
 ```powershell
 python -m unittest discover -s tests -v
 ```
+
+## Practicar el cálculo sin ejecutar el programa
+
+Toma `DEMO-005` del CSV de ejemplo. Elige la dirección más cargada,
+proyéctala con un 20 % de crecimiento y calcula utilización, margen y
+estado con un umbral del 80 %. Luego ejecuta el primer comando de la guía
+y compara tu cálculo con esa fila del reporte.
