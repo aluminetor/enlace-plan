@@ -62,3 +62,11 @@ filtra un solo escenario y muestra el máximo de
 enlace que requiere revisión. Titula el indicador «Utilización máxima de un
 enlace por sede» y deja el detalle por enlace debajo. No lo presentes como
 utilización total de la sede.
+
+## Identificar las corridas al combinar archivos
+
+Además del nombre del escenario, anota qué CSV de entrada usaste y los
+valores de crecimiento y umbral. Por ejemplo, «+20 %, umbral 80 %» y
+«+20 %, umbral 90 %» son dos corridas diferentes aunque proyecten el mismo
+tráfico. Si usas ambos archivos en un gráfico de estados, conserva la
+etiqueta completa para saber qué regla produjo cada clasificación.
