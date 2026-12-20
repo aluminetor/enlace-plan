@@ -76,3 +76,11 @@ solo la capacidad de ese enlace y exporta cada corrida a un archivo distinto:
 Las dos capacidades cubren los 102 Mb/s proyectados, pero solo la de
 150 Mb/s queda por debajo del umbral en este ejemplo. Conserva separado
 el inventario original: estas capacidades son hipótesis, no mediciones.
+
+## Leer los valores que caen justo en un límite
+
+Con capacidad de 100 Mb/s y umbral del 80 %, una proyección de 80 Mb/s
+queda en `REVISAR`; una de 100 Mb/s, en `AL_LIMITE`, aunque el margen
+sea exactamente cero. Reserva `OK` para valores por debajo del umbral.
+Para un tablero, usa la columna `estado` exportada en lugar de
+reclasificar a partir del porcentaje redondeado que se muestra.
