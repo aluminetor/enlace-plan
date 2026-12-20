@@ -37,3 +37,10 @@ faltantes con ceros: un hueco significa que no hubo medición, no que el
 enlace no tuviera tráfico. Si el hueco coincide con la hora de mayor
 demanda, marca el p95 como incompleto antes de usarlo para dimensionar
 capacidad. La cobertura se revisa en la fuente; no es una columna del reporte.
+
+## Comprobar cobertura en ambas direcciones
+
+Si RX tiene 12 muestras y TX solo 9 de las 12 esperadas, la cobertura es
+100 % en RX y 75 % en TX. No des por completo el enlace solo porque RX está
+completo: el p95 de TX puede no reflejar su carga si faltan las horas de
+mayor tráfico. Revisa el hueco en la fuente antes de comparar direcciones.
