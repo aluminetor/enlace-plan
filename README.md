@@ -72,3 +72,10 @@ Toma `DEMO-005` del CSV de ejemplo. Elige la dirección más cargada,
 proyéctala con un 20 % de crecimiento y calcula utilización, margen y
 estado con un umbral del 80 %. Luego ejecuta el primer comando de la guía
 y compara tu cálculo con esa fila del reporte.
+
+## Empezar por una dirección
+
+Para revisar `DEMO-001`, empieza por TX: su p95 es 85 Mb/s frente a
+34 Mb/s en RX. Abre la gráfica de TX del mismo período para ver si la carga
+es sostenida o se concentra en ciertas franjas. El CSV no conserva las horas
+ni permite distinguir esos dos casos.
