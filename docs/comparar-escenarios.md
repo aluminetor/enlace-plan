@@ -84,3 +84,11 @@ queda en `REVISAR`; una de 100 Mb/s, en `AL_LIMITE`, aunque el margen
 sea exactamente cero. Reserva `OK` para valores por debajo del umbral.
 Para un tablero, usa la columna `estado` exportada en lugar de
 reclasificar a partir del porcentaje redondeado que se muestra.
+
+## Cuando RX y TX no crecen al mismo ritmo
+
+El parámetro `--crecimiento` no admite un porcentaje por dirección. En
+`DEMO-001`, si RX subiera un 50 % (34 → 51 Mb/s) y TX siguiera en
+85 Mb/s, TX seguiría siendo el sentido más cargado. Ejecutar el programa
+con `--crecimiento 50` proyectaría TX a 127,5 Mb/s, lo cual describe otro
+escenario. Para una hipótesis por sentido, calcula ambos valores por separado.
