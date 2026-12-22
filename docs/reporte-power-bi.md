@@ -70,3 +70,11 @@ valores de crecimiento y umbral. Por ejemplo, «+20 %, umbral 80 %» y
 «+20 %, umbral 90 %» son dos corridas diferentes aunque proyecten el mismo
 tráfico. Si usas ambos archivos en un gráfico de estados, conserva la
 etiqueta completa para saber qué regla produjo cada clasificación.
+
+## No confundir enlaces en revisión con enlaces al límite
+
+Si necesitas una sola tarjeta de priorización, cuenta `REVISAR` y
+`AL_LIMITE` bajo el rótulo «Enlaces por revisar». En el escenario ficticio
++20 % con umbral del 80 %, son 3 de 5. Si el rótulo es «Enlaces que
+alcanzan o superan la capacidad proyectada», cuenta solo `AL_LIMITE`: es
+1 de 5. Usa el mismo filtro de escenario para el numerador y el total.
