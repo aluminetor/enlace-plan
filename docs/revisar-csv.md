@@ -51,3 +51,11 @@ Si un proveedor identifica un circuito como `00042`, importa `enlace`
 como texto al abrir el CSV en una hoja de cálculo. Convertirlo a número lo
 deja como `42` y puede romper el cruce con el inventario. Guarda el original
 y comprueba el identificador en el texto del CSV después de exportar.
+
+## Detectar enlaces asimétricos antes de importar
+
+Si un enlace ofrece 200 Mb/s de bajada y 50 Mb/s de subida, no agregues
+ambas cifras ni registres 200 como capacidad común. Un TX de 45 Mb/s ocupa
+el 90 % de 50 Mb/s, no el 22,5 % de 200 Mb/s. Esta herramienta espera una
+capacidad común para RX y TX; conserva ese enlace aparte y evalúa cada
+sentido con su propia capacidad.
