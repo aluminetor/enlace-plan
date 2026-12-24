@@ -92,3 +92,10 @@ El parámetro `--crecimiento` no admite un porcentaje por dirección. En
 85 Mb/s, TX seguiría siendo el sentido más cargado. Ejecutar el programa
 con `--crecimiento 50` proyectaría TX a 127,5 Mb/s, lo cual describe otro
 escenario. Para una hipótesis por sentido, calcula ambos valores por separado.
+
+## Porcentajes frente a puntos porcentuales
+
+En `DEMO-001`, pasar del 85 % de utilización al 102 % implica un aumento
+de 17 puntos porcentuales. El crecimiento relativo es del 20 % porque
+`(102 - 85) / 85 = 0,20`. Distingue las dos medidas al comparar escenarios
+en un tablero, ya que expresan cambios diferentes.
