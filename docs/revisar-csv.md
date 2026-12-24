@@ -59,3 +59,12 @@ ambas cifras ni registres 200 como capacidad común. Un TX de 45 Mb/s ocupa
 el 90 % de 50 Mb/s, no el 22,5 % de 200 Mb/s. Esta herramienta espera una
 capacidad común para RX y TX; conserva ese enlace aparte y evalúa cada
 sentido con su propia capacidad.
+
+## Reto de práctica con muestras ficticias
+
+Antes de simular, escribe un pequeño programa que cuente las mediciones
+válidas de TX por sede. Usa tres muestras por sede: Norte (`0`, `18`, sin
+dato) y Sur (`12`, `0`, `20`), en Mb/s. Una medición de cero es válida;
+una vacía no. Tu resultado debe indicar 2 de 3 para Norte y 3 de 3 para Sur.
+Intenta resolverlo sin ayuda de IA. Esta tabla de muestras es un ejercicio
+aparte, no el formato de entrada de Enlace Plan.
