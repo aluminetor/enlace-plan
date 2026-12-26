@@ -79,3 +79,10 @@ Para revisar `DEMO-001`, empieza por TX: su p95 es 85 Mb/s frente a
 34 Mb/s en RX. Abre la gráfica de TX del mismo período para ver si la carga
 es sostenida o se concentra en ciertas franjas. El CSV no conserva las horas
 ni permite distinguir esos dos casos.
+
+## Qué no mide el reporte
+
+Que un enlace tenga p95 de 85 Mb/s no significa que estuvo saturado
+el 5 % del tiempo. Para estimar duración de saturación necesitas las
+muestras originales, un límite definido y la frecuencia de medición.
+Enlace Plan solo aporta una referencia de capacidad histórica y proyectada.
