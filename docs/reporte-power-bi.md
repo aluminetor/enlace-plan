@@ -7,9 +7,12 @@ incluye la dirección más cargada, utilización proyectada, margen y estado.
 - Lee las columnas de utilización y margen como números decimales. El CSV usa
   punto decimal; si tu configuración regional espera coma, importa los números
   con una configuración regional que reconozca el punto.
-- `utilizacion_proyectada_pct` ya está en escala 0–100: 102,00 en la tabla
-  significa 102 %, no 10.200 %. Si usas formato porcentual nativo a partir de
-  esa columna, divídela por 100 primero.
+- Cada unidad de `utilizacion_proyectada_pct` equivale a un punto porcentual:
+  102 significa 102 %, no 10.200 %. La columna puede superar 100. Si usas
+  el formato porcentual de Power BI, divídela por 100 primero.
+- Conserva `estado`: se calcula antes del redondeo de la exportación. Por
+  ejemplo, 79,999 % se muestra como 80,00 % en el CSV, aunque sigue siendo
+  `OK` con umbral del 80 %.
 - Ordena un gráfico de barras por utilización proyectada y agrega una
   referencia al 100 %. En una tabla, muestra enlace, sede, dirección y margen
   juntos para poder identificar qué revisar. No sumes los porcentajes de varios
