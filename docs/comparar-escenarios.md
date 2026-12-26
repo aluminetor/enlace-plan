@@ -99,3 +99,10 @@ En `DEMO-001`, pasar del 85 % de utilización al 102 % implica un aumento
 de 17 puntos porcentuales. El crecimiento relativo es del 20 % porque
 `(102 - 85) / 85 = 0,20`. Distingue las dos medidas al comparar escenarios
 en un tablero, ya que expresan cambios diferentes.
+
+## No omitir el crecimiento en el escenario base
+
+Sin `--crecimiento`, el programa aplica un aumento del 20 %. Escribe
+`--crecimiento 0` para comparar contra el p95 histórico sin crecimiento.
+El umbral predeterminado es 80 %; especificarlo en todas las corridas
+facilita repetir la comparación más adelante.
