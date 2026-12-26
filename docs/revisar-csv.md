@@ -68,3 +68,11 @@ dato) y Sur (`12`, `0`, `20`), en Mb/s. Una medición de cero es válida;
 una vacía no. Tu resultado debe indicar 2 de 3 para Norte y 3 de 3 para Sur.
 Intenta resolverlo sin ayuda de IA. Esta tabla de muestras es un ejercicio
 aparte, no el formato de entrada de Enlace Plan.
+
+## Evitar duplicados de telemetría
+
+Antes de calcular el p95, verifica que no haya dos registros del mismo
+circuito, dirección e instante de muestreo. Si son idénticos y proceden
+de una retransmisión, conserva uno; si tienen valores distintos, revisa
+la fuente antes de elegir. Dos muestras repetidas no representan dos
+intervalos de observación y pueden distorsionar la cobertura.
