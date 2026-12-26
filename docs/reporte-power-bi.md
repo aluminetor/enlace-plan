@@ -78,3 +78,11 @@ Si necesitas una sola tarjeta de priorización, cuenta `REVISAR` y
 +20 % con umbral del 80 %, son 3 de 5. Si el rótulo es «Enlaces que
 alcanzan o superan la capacidad proyectada», cuenta solo `AL_LIMITE`: es
 1 de 5. Usa el mismo filtro de escenario para el numerador y el total.
+
+## Comparar gráficos con la misma escala
+
+Si muestras escenarios en gráficos separados, usa la misma escala de
+utilización y deja espacio para valores superiores al 100 %. Una escala
+limitada a 100 ocultaría parte del exceso de `DEMO-001` en el escenario
++40 % (119 %). Mantén visible la referencia del límite y no recortes
+a 100 los valores exportados.
