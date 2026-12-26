@@ -86,3 +86,10 @@ Que un enlace tenga p95 de 85 Mb/s no significa que estuvo saturado
 el 5 % del tiempo. Para estimar duración de saturación necesitas las
 muestras originales, un límite definido y la frecuencia de medición.
 Enlace Plan solo aporta una referencia de capacidad histórica y proyectada.
+
+## Cuando RX y TX tienen el mismo p95
+
+`DEMO-004` tiene 90 Mb/s en cada dirección y una capacidad de 200 Mb/s.
+El reporte indica `RX/TX` y usa 90 Mb/s, no 180. Con crecimiento del 20 %,
+la proyección es de 108 Mb/s, utilización del 54 %, margen de 92 Mb/s
+y estado `OK` con umbral del 80 %.
