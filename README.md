@@ -93,3 +93,10 @@ Enlace Plan solo aporta una referencia de capacidad histórica y proyectada.
 El reporte indica `RX/TX` y usa 90 Mb/s, no 180. Con crecimiento del 20 %,
 la proyección es de 108 Mb/s, utilización del 54 %, margen de 92 Mb/s
 y estado `OK` con umbral del 80 %.
+
+## Cuando la proyección llega exactamente al límite
+
+Para un enlace ficticio de 100 Mb/s con p95 dominante de 80 Mb/s y
+crecimiento del 25 %, la proyección es de 100 Mb/s: utilización del 100 %,
+margen de 0 Mb/s y estado `AL_LIMITE`. No hace falta superar el 100 % para
+recibir esa clasificación, aunque el umbral de revisión sea del 80 %.
