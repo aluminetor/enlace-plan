@@ -76,3 +76,11 @@ circuito, dirección e instante de muestreo. Si son idénticos y proceden
 de una retransmisión, conserva uno; si tienen valores distintos, revisa
 la fuente antes de elegir. Dos muestras repetidas no representan dos
 intervalos de observación y pueden distorsionar la cobertura.
+
+## Revisar valores p95 vacíos
+
+Una celda vacía en `p95_rx_mbps` o `p95_tx_mbps` hace que la lectura del CSV
+falle con un error que indica la línea. Corrige el dato en la fuente; no lo
+sustituyas por cero. Si TX realmente midió 0 Mb/s y RX 34 Mb/s en un enlace
+de 100 Mb/s, el escenario +20 % proyecta 40,8 % de utilización y 59,2 Mb/s
+de margen; queda `OK` con umbral del 80 %.
