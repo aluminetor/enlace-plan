@@ -89,3 +89,11 @@ utilización y deja espacio para valores superiores al 100 %. Una escala
 limitada a 100 ocultaría parte del exceso de `DEMO-001` en el escenario
 +40 % (119 %). Mantén visible la referencia del límite y no recortes
 a 100 los valores exportados.
+
+## Orden y precisión de la utilización
+
+El programa ordena por utilización proyectada sin el redondeo del CSV, y
+usa el identificador del enlace para resolver empates exactos. Dos valores
+como 90,004 % y 90,001 % se exportan como 90,00 %, pero no eran iguales.
+Si el tablero necesita conservar el orden original, añade un índice al
+importar cada reporte antes de ordenar sus filas.
