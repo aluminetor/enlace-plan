@@ -84,3 +84,10 @@ falle con un error que indica la línea. Corrige el dato en la fuente; no lo
 sustituyas por cero. Si TX realmente midió 0 Mb/s y RX 34 Mb/s en un enlace
 de 100 Mb/s, el escenario +20 % proyecta 40,8 % de utilización y 59,2 Mb/s
 de margen; queda `OK` con umbral del 80 %.
+
+## Revisar nombres de columnas
+
+Los cinco encabezados deben coincidir exactamente con los del ejemplo.
+Puedes cambiar su orden si cada valor queda bajo su encabezado correcto,
+pero no duplicar, añadir ni omitir columnas. Revisa también mayúsculas,
+acentos y espacios añadidos por la hoja de cálculo.
