@@ -106,3 +106,10 @@ Sin `--crecimiento`, el programa aplica un aumento del 20 %. Escribe
 `--crecimiento 0` para comparar contra el p95 histórico sin crecimiento.
 El umbral predeterminado es 80 %; especificarlo en todas las corridas
 facilita repetir la comparación más adelante.
+
+## El umbral máximo no deja una categoría intermedia
+
+Con `--umbral 100`, cualquier utilización proyectada inferior al 100 %
+queda `OK`; desde el 100 % queda `AL_LIMITE`. No habrá filas `REVISAR`.
+Si quieres anticipar una posible ampliación antes de llegar al límite,
+usa un umbral inferior, como el 80 %.
