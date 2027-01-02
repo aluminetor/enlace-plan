@@ -113,3 +113,10 @@ Con `--umbral 100`, cualquier utilización proyectada inferior al 100 %
 queda `OK`; desde el 100 % queda `AL_LIMITE`. No habrá filas `REVISAR`.
 Si quieres anticipar una posible ampliación antes de llegar al límite,
 usa un umbral inferior, como el 80 %.
+
+## Distinguir estado base y proyectado
+
+Con el umbral al 80 %, `DEMO-001` queda `REVISAR` con crecimiento cero
+(85 %) y `AL_LIMITE` con crecimiento del 20 % (102 %). La columna
+`estado` corresponde a la proyección de cada corrida. El cambio de
+etiqueta no prueba que el enlace ya esté saturado en producción.
