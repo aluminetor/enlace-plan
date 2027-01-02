@@ -91,3 +91,10 @@ Los cinco encabezados deben coincidir exactamente con los del ejemplo.
 Puedes cambiar su orden si cada valor queda bajo su encabezado correcto,
 pero no duplicar, añadir ni omitir columnas. Revisa también mayúsculas,
 acentos y espacios añadidos por la hoja de cálculo.
+
+## Revisar cambios de capacidad durante la medición
+
+Si un circuito pasó de 50 a 100 Mb/s a mitad del mes, documenta la fecha
+del cambio. No compares automáticamente el p95 de todo el mes con la
+capacidad nueva: usa un periodo representativo después de la ampliación
+o separa ambos periodos antes de preparar los escenarios.
