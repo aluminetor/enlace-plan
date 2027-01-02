@@ -104,3 +104,10 @@ En un gráfico por enlace, compara `utilizacion_actual_pct` y
 `utilizacion_proyectada_pct` con el mismo eje. La primera representa el
 p95 de partida, no una lectura en vivo; la segunda incorpora el crecimiento
 supuesto. En el escenario base con crecimiento cero, ambas coinciden.
+
+## Detectar importaciones duplicadas
+
+En una tabla con varias corridas, cada combinación de `escenario` y
+`enlace` debe aparecer una sola vez. Si el escenario +20 % del ejemplo
+tiene diez filas en vez de cinco, comprueba si se importó dos veces
+el mismo archivo antes de calcular los recuentos por estado.
